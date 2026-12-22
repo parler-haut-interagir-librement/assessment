@@ -6,6 +6,13 @@ All notable changes to `phil/assessment` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-22
+
+### Fixed
+
+- The time limit of an attempt and its grace last the time set around a change of time, when the clock runs in a
+  timezone that has one: it was an hour off.
+
 ## 0.1.0-alpha - 2026-12-18
 
 ### Added
@@ -72,4 +79,3 @@ Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) princi
   started before keeps its answers, but may show other choices.
 - `DistractorAnalysis` counts an option left out of an attempt's draw only among the attempts shown it:
   `ChoiceCount::$upperShown` and `$lowerShown`, and `deservesReview()` compares the shares of each group.
-
