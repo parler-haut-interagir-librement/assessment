@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=39b0fdbcfd925ee9fa8bf9db49f691fefa909ed8bc0d613a78c6d3d4189f98bc -->
+<!-- phil-dev source-sha256=e73b707239168ac53f72e327c085c5436289dfbe209351412ce4bacb84a55c39 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/assessment` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.2-alpha - 2026-12-26
+
+### Sécurité
+
+- Exige `phil/import-wizard` 0.3.2-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.1.1-alpha - 2026-12-22
 
